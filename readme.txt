@@ -49,7 +49,7 @@ Good news, this plugin is free for everyone! Since it's released under the GPL3+
 3. In Archive, also possible to restore, WP 3*
 
 == Changelog ==
-= 1.0.3 = (2026-11-30)
+= 1.0.3 (2026-11-30) =
 * Fix a security risk with capability check.
 
 = 1.0.2 (2015-04-06) =
