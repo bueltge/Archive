@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Archive
  * Description: Archive your post types, also with cron.
- * Version:     1.0.2
+ * Version:     1.0.3
  * Plugin URI:  https://github.com/bueltge/Archive
  * Text Domain: archive
  * Domain Path: /languages
@@ -16,7 +16,7 @@
  * @package WordPress
  * @author  Frank Bültge <f.bueltge@inpsyde.com>
  * @license http://opensource.org/licenses/gpl-license.php GNU Public License
- * @version 2015-04-06
+ * @version 2026-11-30
  */
 
 /**
