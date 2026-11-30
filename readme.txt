@@ -1,8 +1,8 @@
 ﻿=== Archive ===
-Contributors: Bueltge, inpsyde
+Contributors: Bueltge
 Tags: post, custom post type, archive
 Requires at least: 3.0
-Tested up to: 4.7.2
+Tested up to: 7.2
 Stable tag: trunk
 
 Archive your post types, also possible with cron and list via shortcode on frontend.
@@ -48,6 +48,9 @@ Good news, this plugin is free for everyone! Since it's released under the GPL3+
 3. In Archive, also possible to restore, WP 3*
 
 == Changelog ==
+= 1.0.3 = (2026-11-30)
+* Fix a security risk with capability check.
+
 = 1.0.2 (2015-04-06) =
 * Fix for activation and 3 characters of unexpected output
 * Small sanitation enhancements
