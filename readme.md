@@ -28,8 +28,6 @@ Display posts that have this tag, using tag slug, like `tag="cooking"`. If you n
 
 Also you can change the parameters to create the custom post type of the Archiv via the filter hook `archive_post_type_arguments`.
 
-### Crafted by [Inpsyde](http://inpsyde.com) &middot; Engineering the web since 2006.
-
 ## Installation
 ### Requirements
 * WordPress version 3.0 and later
