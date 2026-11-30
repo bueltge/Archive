@@ -4,6 +4,7 @@ Tags: post, custom post type, archive
 Requires at least: 3.0
 Tested up to: 7.2
 Stable tag: trunk
+License: GPLv2+
 
 Archive your post types, also possible with cron and list via shortcode on frontend.
 
