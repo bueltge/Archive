@@ -651,6 +651,15 @@ class FB_Archive {
 	 */
 	public function archive_post_type() {
 
+		// Verify nonce
+		check_admin_referer( 'archive-post_' . ( isset( $_GET['post'] ) ? $_GET['post'] : $_REQUEST['post'] ) );
+
+		$nocapability = esc_attr__( 'You do not have sufficient permissions to archive posts.', self::$textdomain );
+		// Check user capability
+		if ( ! current_user_can( 'edit_posts' ) ) {
+			wp_die( $nocapability );
+		}
+		
 		if ( ! (
 			isset( $_GET[ 'post' ] ) || ( isset( $_REQUEST[ 'action' ] ) && 'archive' == $_REQUEST[ 'action' ] )
 		)
@@ -661,6 +670,10 @@ class FB_Archive {
 		$id = (int) ( isset( $_GET[ 'post' ] ) ? $_GET[ 'post' ] : $_REQUEST[ 'post' ] );
 
 		if ( $id ) {
+			if ( ! current_user_can( 'edit_posts' ) ) {
+				wp_die( $nocapability );
+			}
+			
 			$redirect_post_type = '';
 			$archived_post_type = get_post_type( $id );
 			if ( ! empty( $archived_post_type ) ) {
